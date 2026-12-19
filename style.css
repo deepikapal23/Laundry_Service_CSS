@@ -1,0 +1,49 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{min-height:100vh;padding:0 clamp(20px,7vw,110px);font-family:Arial,Helvetica,sans-serif;color:#26364a;background:#f8fbff}
+.navbar{min-height:92px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{color:#26364a;font-size:27px;font-weight:800;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,38px)}
+nav a{color:#526174;font-size:15px;text-decoration:none;transition:color .2s}
+nav a:hover{color:#159fca}
+.hero{min-height:570px;display:flex;align-items:center;justify-content:space-between;gap:40px;padding:55px 2vw 75px;overflow:hidden}
+.hero-content{max-width:590px;z-index:1}
+.eyebrow{margin-bottom:14px;color:#159fca;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+h1{margin-bottom:18px;color:#354253;font-size:clamp(34px,4.1vw,53px);line-height:1.18;letter-spacing:-1.5px}
+h1 span{color:#27afd0}
+.description{max-width:520px;margin-bottom:30px;color:#8995a3;font-size:16px;line-height:1.75}
+.cta-button{display:inline-block;padding:19px 34px;border-radius:13px;background:#25afd0;box-shadow:0 8px 18px #25afd02e;color:white;font-size:15px;font-weight:700;text-decoration:none;transition:transform .28s,background-color .28s,box-shadow .28s}
+.cta-button:hover{transform:scale(1.1) rotate(-4deg);background:#168fb3;box-shadow:0 14px 25px #168fb347}
+.hero-visual{position:relative;flex:0 1 430px;width:430px;height:390px;min-width:290px;display:grid;place-items:center;isolation:isolate}
+.washing-machine{position:relative;z-index:2;width:245px;height:270px;padding:12px;border:9px solid #dce8f1;border-radius:23px;background:linear-gradient(145deg,#35b9e1,#087fbd);box-shadow:12px 18px 28px #2a4c6729;animation:machine-breathe 3.8s ease-in-out infinite}
+.machine-top{height:47px;display:flex;align-items:center;gap:10px;padding:0 10px;border-radius:8px;background:#e8edf2}
+.machine-top i{width:16px;height:16px;border-radius:50%;background:#e8bd48}
+.machine-top b{width:55px;height:12px;margin-left:auto;border-radius:10px;background:#e8bd48}
+.machine-door{position:absolute;left:42px;bottom:25px;width:145px;height:145px;display:grid;place-items:center;border:14px solid #e6edf4;border-radius:50%;background:#174f9b}
+.door-glass{width:91px;height:91px;display:grid;place-items:center;overflow:hidden;border-radius:50%;background:radial-gradient(circle at 35% 28%,#78def1,#0874b8 70%)}
+.door-glass span{width:62px;height:62px;border:7px solid #ffffff8c;border-right-color:transparent;border-radius:50%;animation:spin 2.2s linear infinite}
+.orbit{position:absolute;z-index:1;border:2px dashed #25afd038;border-radius:50%;pointer-events:none}
+.orbit-one{width:350px;height:255px;transform:rotate(-17deg)}
+.orbit-two{width:285px;height:340px;transform:rotate(28deg)}
+.orbit-item{position:absolute;z-index:3;transform-origin:center;animation:orbit-travel 8s linear infinite}
+.detergent{top:28px;left:178px;width:48px;height:65px;border-radius:8px 8px 11px 11px;background:linear-gradient(90deg,#f4c94f,#e6a92e);box-shadow:0 7px 14px #2a4c6721;animation-delay:-1s}
+.detergent i{position:absolute;top:-8px;left:13px;width:23px;height:10px;border-radius:4px 4px 1px 1px;background:#268ec5}
+.detergent b{position:absolute;top:25px;left:8px;width:32px;height:18px;border-radius:4px;background:#fff5d2}
+.shirt{right:27px;top:145px;width:55px;height:52px;border-radius:9px;background:#8ed5a9;clip-path:polygon(25% 0,42% 12%,58% 12%,75% 0,100% 22%,83% 43%,75% 35%,75% 100%,25% 100%,25% 35%,17% 43%,0 22%);animation-delay:-3s}
+.sock{left:48px;bottom:75px;width:31px;height:48px;border-radius:12px 12px 8px 8px;background:#f3a7a2;animation-delay:-5s}
+.sock:after{content:"";position:absolute;bottom:0;left:0;width:39px;height:17px;border-radius:5px 12px 12px 8px;background:#f3a7a2}
+.bubbles{top:70px;right:62px;width:58px;height:55px;animation-delay:-6s}
+.bubbles i{position:absolute;display:block;border:2px solid #77d5eb;border-radius:50%;background:#ffffffa6}
+.bubbles i:nth-child(1){width:19px;height:19px;left:2px;top:23px}
+.bubbles i:nth-child(2){width:13px;height:13px;left:28px;top:4px}
+.bubbles i:nth-child(3){width:10px;height:10px;right:0;bottom:3px}
+.sparkle{position:absolute;z-index:4;color:#e8bd48;font-size:25px;animation:twinkle 1.8s ease-in-out infinite}
+.sparkle-one{top:42px;left:55px}.sparkle-two{right:32px;bottom:55px;animation-delay:.8s}
+@keyframes orbit-travel{0%{translate:0 0;rotate:0deg;scale:1 1}12%{translate:78px 25px;rotate:35deg;scale:1.12 .88}25%{translate:105px 95px;rotate:90deg;scale:.88 1.12}37%{translate:55px 150px;rotate:135deg;scale:1.1 .9}50%{translate:0 165px;rotate:180deg;scale:1 1}62%{translate:-75px 125px;rotate:225deg;scale:.88 1.12}75%{translate:-105px 55px;rotate:270deg;scale:1.12 .88}87%{translate:-55px -15px;rotate:315deg;scale:.9 1.1}100%{translate:0 0;rotate:360deg;scale:1 1}}
+@keyframes machine-breathe{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-9px) scale(1.025)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes twinkle{0%,100%{opacity:.45;transform:scale(.75) rotate(0)}50%{opacity:1;transform:scale(1.2) rotate(25deg)}}
+.below{padding:35px 2vw 70px;text-align:center}.below h2{margin-bottom:10px;color:#354253}.below p{color:#8995a3}
+@media(max-width:760px){body{padding:0 22px}.navbar{align-items:flex-start;flex-direction:column;padding:22px 0}nav{gap:15px 22px}.hero{min-height:auto;flex-direction:column;align-items:flex-start;padding:45px 0 55px}.hero-visual{align-self:center;width:min(100%,430px);flex-basis:390px}}
+@media(max-width:420px){nav a{font-size:13px}.hero-visual{transform:scale(.82);transform-origin:top center;margin-bottom:-65px}.cta-button{padding:16px 24px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
